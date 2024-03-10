@@ -1,12 +1,12 @@
-Welcome to the 7376211CS195 wiki!\n
+- Welcome to the 7376211CS195 wiki!
 
-For Golang one credit course:\n
+- For Golang one credit course:
 
--install vscode \n
--install Go lang from the official website\n
--add go extension in vscode\n
--install docker desktop\n
--install postman\n
+- install vscode 
+- install Go lang from the official website
+- add go extension in vscode
+- install docker desktop
+- install postman
 
 
 
