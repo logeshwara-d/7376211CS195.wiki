@@ -9,26 +9,40 @@
 - install postman
 
 
+![Screenshot 2024-03-10 094946](https://github.com/logeshwara-d/7376211CS195/assets/143588757/2f59b194-bc0a-4f07-8cf6-0589b1fae587)
 
-![Screenshot 2024-03-10 124101](https://github.com/logeshwara-d/7376211CS195/assets/143588757/eb52c3c3-2e67-4c97-8fa2-51e9bb476fc7)
-![Screenshot 2024-03-10 134231](https://github.com/logeshwara-d/7376211CS195/assets/143588757/992261da-4254-4c37-b912-0aab5851e95e)
-![Screenshot 2024-03-10 140421](https://github.com/logeshwara-d/7376211CS195/assets/143588757/3655b588-28c7-4567-a9d1-5a7e69a32ea6)
-![Screenshot 2024-03-10 140721](https://github.com/logeshwara-d/7376211CS195/assets/143588757/ff830c5c-da9f-4936-9e97-f419ec981900)
-![Screenshot 2024-03-10 140835](https://github.com/logeshwara-d/7376211CS195/assets/143588757/e06f1ae7-cda9-4561-b83a-ea0442c1c999)
-![Screenshot 2024-03-10 145558](https://github.com/logeshwara-d/7376211CS195/assets/143588757/6e375be2-0d20-4293-83b6-ae92b9ba03fe)
-![Screenshot 2024-03-10 150108](https://github.com/logeshwara-d/7376211CS195/assets/143588757/03e493d7-3c04-4248-8973-8dd97c512cdd)
-![Screenshot 2024-03-10 152521](https://github.com/logeshwara-d/7376211CS195/assets/143588757/be7014de-eb59-41c7-8afa-9e0bbf186f91)
-![Screenshot 2024-03-10 153554](https://github.com/logeshwara-d/7376211CS195/assets/143588757/c8ff70c5-0cdc-4ad8-b6b4-3ec5fce4b064)
-![Screenshot 2024-03-10 153629](https://github.com/logeshwara-d/7376211CS195/assets/143588757/6137a7cc-174b-44dd-8348-c42d8a04a768)
-![Screenshot 2024-03-10 155447](https://github.com/logeshwara-d/7376211CS195/assets/143588757/1f5b8549-7515-4741-bd20-4873faccdb2a)
-![Screenshot 2024-03-10 155519](https://github.com/logeshwara-d/7376211CS195/assets/143588757/fe27b1b0-dcde-4520-a402-5fd86da94d04)
-![Screenshot 2024-03-10 094946](https://github.com/logeshwara-d/7376211CS195/assets/143588757/ab2e8848-6f19-431b-9018-0a58aa262b16)
-![Screenshot 2024-03-10 095356](https://github.com/logeshwara-d/7376211CS195/assets/143588757/c31c4546-50b9-4ae5-ac03-31f1c501464b)
-![Screenshot 2024-03-10 095659](https://github.com/logeshwara-d/7376211CS195/assets/143588757/c4ec328b-2f94-4c63-9cbe-72eb30ef26f8)
-![Screenshot 2024-03-10 100204](https://github.com/logeshwara-d/7376211CS195/assets/143588757/d486611c-6c9b-4f8a-8396-0c3446434706)
-![Screenshot 2024-03-10 105427](https://github.com/logeshwara-d/7376211CS195/assets/143588757/63981204-2f73-46c6-888e-3a689be9a88f)
-![Screenshot 2024-03-10 110758](https://github.com/logeshwara-d/7376211CS195/assets/143588757/475300c2-763e-4e26-a245-5a980a08e1b2)
-![Screenshot 2024-03-10 113825](https://github.com/logeshwara-d/7376211CS195/assets/143588757/80e10380-07c3-4e9a-97f4-a54ee4ba0fa2)
-![Screenshot 2024-03-10 115354](https://github.com/logeshwara-d/7376211CS195/assets/143588757/bd3052f7-7f04-4ebb-a03f-98663f381ff3)
-![Screenshot 2024-03-10 120926](https://github.com/logeshwara-d/7376211CS195/assets/143588757/6f83d779-ac2b-4621-8ff5-855e768c666a)
-![Screenshot 2024-03-10 123931](https://github.com/logeshwara-d/7376211CS195/assets/143588757/c3fbdcd8-edc8-4420-9e9d-a98631ab87c1)
+
+![Screenshot 2024-03-10 095356](https://github.com/logeshwara-d/7376211CS195/assets/143588757/356c5734-97b6-47dd-a9d0-8c3df
+![Screenshot 2024-03-10 095659](https://github.com/logeshwara-d/7376211CS195/assets/143588757/5d689f78-e4d6-4837-a316-de290904273d)
+d2ff1fc)
+
+
+![Screenshot 2024-03-10 100204](https://github.com/logeshwara-d/7376211CS195/assets/143588757/37b19ffc-9159-48c5-8ccc-7ff8d044a692)
+
+
+![Screenshot 2024-03-10 105427](https://github.com/logeshwara-d/7376211CS195/assets/143588757/6523da41-221b-4271-b408-17de47ee2c77)
+
+
+![Screenshot 2024-03-10 110758](https://github.com/logeshwara-d/7376211CS195/assets/143588757/874532b6-69d4-4076-a7ad-d17aedc403b2)
+
+![Screenshot 2024-03-10 113825](https://github.com/logeshwara-d/7376211CS195/assets/143588757/12bc7c16-6d3a-4806-b361-31a536165204)
+
+
+![Screenshot 2024-03-10 115354](https://github.com/logeshwara-d/7376211CS195/assets/143588757/058e32c9-3499-4e44-a2a5-59492be2422f)
+![Screenshot 2024-03-10 120926](https://github.com/logeshwara-d/7376211CS195/assets/143588757/1ce6f378-9299-4125-8dc1-d668cf82fc2d)
+
+![Screenshot 2024-03-10 123931](https://github.com/logeshwara-d/7376211CS195/assets/143588757/dac05e8d-a8a6-4675-b529-e8bec41183b3)
+
+
+![Screenshot 2024-03-10 124101](https://github.com/logeshwara-d/7376211CS195/assets/143588757/5f3cce20-efb4-4709-9a7d-2a81e00f0486)
+![Screenshot 2024-03-10 134231](https://github.com/logeshwara-d/7376211CS195/assets/143588757/3e578254-1143-4790-a65b-e2c3cdca5810)
+
+![Screenshot 2024-03-10 140421](https://github.com/logeshwara-d/7376211CS195/assets/143588757/bc949676-3ec2-4929-a097-e7949022afff)
+
+![Screenshot 2024-03-10 140721](https://github.com/logeshwara-d/7376211CS195/assets/143588757/74900189-902b-4e29-9a74-5de447fc2c96)
+![Screenshot 2024-03-10 140835](https://github.com/logeshwara-d/7376211CS195/assets/143588757/44141626-15c5-49b4-9200-a0574bad1e68)
+![Screenshot 2024-03-10 145558](https://github.com/logeshwara-d/7376211CS195/assets/143588757/cd4f0eff-1657-4cf4-ac5e-4483a2f114c9)
+![Screenshot 2024-03-10 150108](https://github.com/logeshwara-d/7376211CS195/assets/143588757/a2c7fa3b-5dc8-4895-bd14-a8ef28c49817)
+![Screenshot 2024-03-10 152521](https://github.com/logeshwara-d/7376211CS195/assets/143588757/349470f6-2c3d-4045-9563-9a504f09e1ab)
+![Screenshot 2024-03-10 153554](https://github.com/logeshwara-d/7376211CS195/assets/143588757/0f56cdbf-faef-4314-bc17-b2b9ffc287f9)
+![Screenshot 2024-03-10 155519](https://github.com/logeshwara-d/7376211CS195/assets/143588757/5e3253ec-892f-4611-ba46-e101af482c3b)
