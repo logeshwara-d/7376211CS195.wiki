@@ -12,9 +12,10 @@
 ![Screenshot 2024-03-10 094946](https://github.com/logeshwara-d/7376211CS195/assets/143588757/2f59b194-bc0a-4f07-8cf6-0589b1fae587)
 
 
-![Screenshot 2024-03-10 095356](https://github.com/logeshwara-d/7376211CS195/assets/143588757/356c5734-97b6-47dd-a9d0-8c3df
+![Screenshot 2024-03-10 095356](https://github.com/logeshwara-d/7376211CS195/assets/143588757/356c5734-97b6-47dd-a9d0-8c3dfd2ff1fc)
+
 ![Screenshot 2024-03-10 095659](https://github.com/logeshwara-d/7376211CS195/assets/143588757/5d689f78-e4d6-4837-a316-de290904273d)
-d2ff1fc)
+
 
 
 ![Screenshot 2024-03-10 100204](https://github.com/logeshwara-d/7376211CS195/assets/143588757/37b19ffc-9159-48c5-8ccc-7ff8d044a692)
